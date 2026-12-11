@@ -1,0 +1,1127 @@
+[
+ {
+  "name": "Andorra",
+  "iso_3166_1": "AD",
+  "stationcount": 6
+ },
+ {
+  "name": "The United Arab Emirates",
+  "iso_3166_1": "AE",
+  "stationcount": 607
+ },
+ {
+  "name": "Afghanistan",
+  "iso_3166_1": "AF",
+  "stationcount": 5
+ },
+ {
+  "name": "Antigua And Barbuda",
+  "iso_3166_1": "AG",
+  "stationcount": 9
+ },
+ {
+  "name": "Anguilla",
+  "iso_3166_1": "AI",
+  "stationcount": 3
+ },
+ {
+  "name": "Albania",
+  "iso_3166_1": "AL",
+  "stationcount": 15
+ },
+ {
+  "name": "Armenia",
+  "iso_3166_1": "AM",
+  "stationcount": 19
+ },
+ {
+  "name": "Angola",
+  "iso_3166_1": "AO",
+  "stationcount": 17
+ },
+ {
+  "name": "Argentina",
+  "iso_3166_1": "AR",
+  "stationcount": 252
+ },
+ {
+  "name": "American Samoa",
+  "iso_3166_1": "AS",
+  "stationcount": 4
+ },
+ {
+  "name": "Austria",
+  "iso_3166_1": "AT",
+  "stationcount": 133
+ },
+ {
+  "name": "Australia",
+  "iso_3166_1": "AU",
+  "stationcount": 424
+ },
+ {
+  "name": "Aruba",
+  "iso_3166_1": "AW",
+  "stationcount": 24
+ },
+ {
+  "name": "Aland Islands",
+  "iso_3166_1": "AX",
+  "stationcount": 1
+ },
+ {
+  "name": "Azerbaijan",
+  "iso_3166_1": "AZ",
+  "stationcount": 28
+ },
+ {
+  "name": "Bosnia And Herzegovina",
+  "iso_3166_1": "BA",
+  "stationcount": 140
+ },
+ {
+  "name": "Barbados",
+  "iso_3166_1": "BB",
+  "stationcount": 13
+ },
+ {
+  "name": "Bangladesh",
+  "iso_3166_1": "BD",
+  "stationcount": 21
+ },
+ {
+  "name": "Belgium",
+  "iso_3166_1": "BE",
+  "stationcount": 201
+ },
+ {
+  "name": "Burkina Faso",
+  "iso_3166_1": "BF",
+  "stationcount": 7
+ },
+ {
+  "name": "Bulgaria",
+  "iso_3166_1": "BG",
+  "stationcount": 73
+ },
+ {
+  "name": "Bahrain",
+  "iso_3166_1": "BH",
+  "stationcount": 7
+ },
+ {
+  "name": "Burundi",
+  "iso_3166_1": "BI",
+  "stationcount": 21
+ },
+ {
+  "name": "Benin",
+  "iso_3166_1": "BJ",
+  "stationcount": 14
+ },
+ {
+  "name": "Bermuda",
+  "iso_3166_1": "BM",
+  "stationcount": 8
+ },
+ {
+  "name": "Brunei Darussalam",
+  "iso_3166_1": "BN",
+  "stationcount": 6
+ },
+ {
+  "name": "Bolivia",
+  "iso_3166_1": "BO",
+  "stationcount": 65
+ },
+ {
+  "name": "Bonaire",
+  "iso_3166_1": "BQ",
+  "stationcount": 4
+ },
+ {
+  "name": "Brazil",
+  "iso_3166_1": "BR",
+  "stationcount": 452
+ },
+ {
+  "name": "The Bahamas",
+  "iso_3166_1": "BS",
+  "stationcount": 15
+ },
+ {
+  "name": "Bhutan",
+  "iso_3166_1": "BT",
+  "stationcount": 3
+ },
+ {
+  "name": "Botswana",
+  "iso_3166_1": "BW",
+  "stationcount": 5
+ },
+ {
+  "name": "Belarus",
+  "iso_3166_1": "BY",
+  "stationcount": 49
+ },
+ {
+  "name": "Belize",
+  "iso_3166_1": "BZ",
+  "stationcount": 21
+ },
+ {
+  "name": "Canada",
+  "iso_3166_1": "CA",
+  "stationcount": 1140
+ },
+ {
+  "name": "The Democratic Republic Of The Congo",
+  "iso_3166_1": "CD",
+  "stationcount": 15
+ },
+ {
+  "name": "The Central African Republic",
+  "iso_3166_1": "CF",
+  "stationcount": 4
+ },
+ {
+  "name": "The Congo",
+  "iso_3166_1": "CG",
+  "stationcount": 5
+ },
+ {
+  "name": "Switzerland",
+  "iso_3166_1": "CH",
+  "stationcount": 555
+ },
+ {
+  "name": "Coted Ivoire",
+  "iso_3166_1": "CI",
+  "stationcount": 33
+ },
+ {
+  "name": "The Cook Islands",
+  "iso_3166_1": "CK",
+  "stationcount": 1
+ },
+ {
+  "name": "Chile",
+  "iso_3166_1": "CL",
+  "stationcount": 1059
+ },
+ {
+  "name": "Cameroon",
+  "iso_3166_1": "CM",
+  "stationcount": 27
+ },
+ {
+  "name": "China",
+  "iso_3166_1": "CN",
+  "stationcount": 1742
+ },
+ {
+  "name": "Colombia",
+  "iso_3166_1": "CO",
+  "stationcount": 145
+ },
+ {
+  "name": "Costa Rica",
+  "iso_3166_1": "CR",
+  "stationcount": 29
+ },
+ {
+  "name": "Cuba",
+  "iso_3166_1": "CU",
+  "stationcount": 33
+ },
+ {
+  "name": "Cabo Verde",
+  "iso_3166_1": "CV",
+  "stationcount": 9
+ },
+ {
+  "name": "Curacao",
+  "iso_3166_1": "CW",
+  "stationcount": 6
+ },
+ {
+  "name": "Cyprus",
+  "iso_3166_1": "CY",
+  "stationcount": 26
+ },
+ {
+  "name": "Czechia",
+  "iso_3166_1": "CZ",
+  "stationcount": 174
+ },
+ {
+  "name": "Germany",
+  "iso_3166_1": "DE",
+  "stationcount": 2297
+ },
+ {
+  "name": "Denmark",
+  "iso_3166_1": "DK",
+  "stationcount": 65
+ },
+ {
+  "name": "Dominica",
+  "iso_3166_1": "DM",
+  "stationcount": 1
+ },
+ {
+  "name": "The Dominican Republic",
+  "iso_3166_1": "DO",
+  "stationcount": 26
+ },
+ {
+  "name": "Algeria",
+  "iso_3166_1": "DZ",
+  "stationcount": 74
+ },
+ {
+  "name": "Ecuador",
+  "iso_3166_1": "EC",
+  "stationcount": 67
+ },
+ {
+  "name": "Estonia",
+  "iso_3166_1": "EE",
+  "stationcount": 17
+ },
+ {
+  "name": "Egypt",
+  "iso_3166_1": "EG",
+  "stationcount": 29
+ },
+ {
+  "name": "Spain",
+  "iso_3166_1": "ES",
+  "stationcount": 364
+ },
+ {
+  "name": "Ethiopia",
+  "iso_3166_1": "ET",
+  "stationcount": 8
+ },
+ {
+  "name": "Finland",
+  "iso_3166_1": "FI",
+  "stationcount": 85
+ },
+ {
+  "name": "Fiji",
+  "iso_3166_1": "FJ",
+  "stationcount": 7
+ },
+ {
+  "name": "The Falkland Islands Malvinas",
+  "iso_3166_1": "FK",
+  "stationcount": 2
+ },
+ {
+  "name": "Federated States Of Micronesia",
+  "iso_3166_1": "FM",
+  "stationcount": 1
+ },
+ {
+  "name": "The Faroe Islands",
+  "iso_3166_1": "FO",
+  "stationcount": 5
+ },
+ {
+  "name": "France",
+  "iso_3166_1": "FR",
+  "stationcount": 1534
+ },
+ {
+  "name": "Gabon",
+  "iso_3166_1": "GA",
+  "stationcount": 1
+ },
+ {
+  "name": "The United Kingdom Of Great Britain And Northern Ireland",
+  "iso_3166_1": "GB",
+  "stationcount": 587
+ },
+ {
+  "name": "Grenada",
+  "iso_3166_1": "GD",
+  "stationcount": 4
+ },
+ {
+  "name": "Georgia",
+  "iso_3166_1": "GE",
+  "stationcount": 14
+ },
+ {
+  "name": "French Guiana",
+  "iso_3166_1": "GF",
+  "stationcount": 4
+ },
+ {
+  "name": "Guernsey",
+  "iso_3166_1": "GG",
+  "stationcount": 2
+ },
+ {
+  "name": "Ghana",
+  "iso_3166_1": "GH",
+  "stationcount": 13
+ },
+ {
+  "name": "Gibraltar",
+  "iso_3166_1": "GI",
+  "stationcount": 2
+ },
+ {
+  "name": "Greenland",
+  "iso_3166_1": "GL",
+  "stationcount": 2
+ },
+ {
+  "name": "The Gambia",
+  "iso_3166_1": "GM",
+  "stationcount": 1
+ },
+ {
+  "name": "Guinea",
+  "iso_3166_1": "GN",
+  "stationcount": 9
+ },
+ {
+  "name": "Guadeloupe",
+  "iso_3166_1": "GP",
+  "stationcount": 7
+ },
+ {
+  "name": "Equatorial Guinea",
+  "iso_3166_1": "GQ",
+  "stationcount": 1
+ },
+ {
+  "name": "Greece",
+  "iso_3166_1": "GR",
+  "stationcount": 1026
+ },
+ {
+  "name": "Guatemala",
+  "iso_3166_1": "GT",
+  "stationcount": 27
+ },
+ {
+  "name": "Guam",
+  "iso_3166_1": "GU",
+  "stationcount": 3
+ },
+ {
+  "name": "Guyana",
+  "iso_3166_1": "GY",
+  "stationcount": 3
+ },
+ {
+  "name": "Hong Kong",
+  "iso_3166_1": "HK",
+  "stationcount": 26
+ },
+ {
+  "name": "Honduras",
+  "iso_3166_1": "HN",
+  "stationcount": 20
+ },
+ {
+  "name": "Croatia",
+  "iso_3166_1": "HR",
+  "stationcount": 147
+ },
+ {
+  "name": "Haiti",
+  "iso_3166_1": "HT",
+  "stationcount": 6
+ },
+ {
+  "name": "Hungary",
+  "iso_3166_1": "HU",
+  "stationcount": 179
+ },
+ {
+  "name": "Indonesia",
+  "iso_3166_1": "ID",
+  "stationcount": 103
+ },
+ {
+  "name": "Ireland",
+  "iso_3166_1": "IE",
+  "stationcount": 80
+ },
+ {
+  "name": "Israel",
+  "iso_3166_1": "IL",
+  "stationcount": 61
+ },
+ {
+  "name": "Isle Of Man",
+  "iso_3166_1": "IM",
+  "stationcount": 2
+ },
+ {
+  "name": "India",
+  "iso_3166_1": "IN",
+  "stationcount": 157
+ },
+ {
+  "name": "Iraq",
+  "iso_3166_1": "IQ",
+  "stationcount": 11
+ },
+ {
+  "name": "Islamic Republic Of Iran",
+  "iso_3166_1": "IR",
+  "stationcount": 13
+ },
+ {
+  "name": "Iceland",
+  "iso_3166_1": "IS",
+  "stationcount": 20
+ },
+ {
+  "name": "Italy",
+  "iso_3166_1": "IT",
+  "stationcount": 877
+ },
+ {
+  "name": "Jersey",
+  "iso_3166_1": "JE",
+  "stationcount": 1
+ },
+ {
+  "name": "Jamaica",
+  "iso_3166_1": "JM",
+  "stationcount": 11
+ },
+ {
+  "name": "Jordan",
+  "iso_3166_1": "JO",
+  "stationcount": 4
+ },
+ {
+  "name": "Japan",
+  "iso_3166_1": "JP",
+  "stationcount": 35
+ },
+ {
+  "name": "Kenya",
+  "iso_3166_1": "KE",
+  "stationcount": 35
+ },
+ {
+  "name": "Kyrgyzstan",
+  "iso_3166_1": "KG",
+  "stationcount": 9
+ },
+ {
+  "name": "Cambodia",
+  "iso_3166_1": "KH",
+  "stationcount": 3
+ },
+ {
+  "name": "The Comoros",
+  "iso_3166_1": "KM",
+  "stationcount": 4
+ },
+ {
+  "name": "Saint Kitts And Nevis",
+  "iso_3166_1": "KN",
+  "stationcount": 1
+ },
+ {
+  "name": "The Republic Of Korea",
+  "iso_3166_1": "KR",
+  "stationcount": 23
+ },
+ {
+  "name": "Kuwait",
+  "iso_3166_1": "KW",
+  "stationcount": 1
+ },
+ {
+  "name": "The Cayman Islands",
+  "iso_3166_1": "KY",
+  "stationcount": 2
+ },
+ {
+  "name": "Kazakhstan",
+  "iso_3166_1": "KZ",
+  "stationcount": 13
+ },
+ {
+  "name": "The Lao Peoples Democratic Republic",
+  "iso_3166_1": "LA",
+  "stationcount": 1
+ },
+ {
+  "name": "Lebanon",
+  "iso_3166_1": "LB",
+  "stationcount": 18
+ },
+ {
+  "name": "Saint Lucia",
+  "iso_3166_1": "LC",
+  "stationcount": 7
+ },
+ {
+  "name": "Liechtenstein",
+  "iso_3166_1": "LI",
+  "stationcount": 1
+ },
+ {
+  "name": "Sri Lanka",
+  "iso_3166_1": "LK",
+  "stationcount": 15
+ },
+ {
+  "name": "Liberia",
+  "iso_3166_1": "LR",
+  "stationcount": 1
+ },
+ {
+  "name": "Lesotho",
+  "iso_3166_1": "LS",
+  "stationcount": 1
+ },
+ {
+  "name": "Lithuania",
+  "iso_3166_1": "LT",
+  "stationcount": 41
+ },
+ {
+  "name": "Luxembourg",
+  "iso_3166_1": "LU",
+  "stationcount": 18
+ },
+ {
+  "name": "Latvia",
+  "iso_3166_1": "LV",
+  "stationcount": 44
+ },
+ {
+  "name": "Libya",
+  "iso_3166_1": "LY",
+  "stationcount": 4
+ },
+ {
+  "name": "Morocco",
+  "iso_3166_1": "MA",
+  "stationcount": 53
+ },
+ {
+  "name": "Monaco",
+  "iso_3166_1": "MC",
+  "stationcount": 5
+ },
+ {
+  "name": "The Republic Of Moldova",
+  "iso_3166_1": "MD",
+  "stationcount": 15
+ },
+ {
+  "name": "Montenegro",
+  "iso_3166_1": "ME",
+  "stationcount": 6
+ },
+ {
+  "name": "Madagascar",
+  "iso_3166_1": "MG",
+  "stationcount": 8
+ },
+ {
+  "name": "The Marshall Islands",
+  "iso_3166_1": "MH",
+  "stationcount": 1
+ },
+ {
+  "name": "Republic Of North Macedonia",
+  "iso_3166_1": "MK",
+  "stationcount": 10
+ },
+ {
+  "name": "Mali",
+  "iso_3166_1": "ML",
+  "stationcount": 3
+ },
+ {
+  "name": "Myanmar",
+  "iso_3166_1": "MM",
+  "stationcount": 4
+ },
+ {
+  "name": "Mongolia",
+  "iso_3166_1": "MN",
+  "stationcount": 8
+ },
+ {
+  "name": "Macao",
+  "iso_3166_1": "MO",
+  "stationcount": 3
+ },
+ {
+  "name": "MP",
+  "iso_3166_1": "MP",
+  "stationcount": 1
+ },
+ {
+  "name": "Martinique",
+  "iso_3166_1": "MQ",
+  "stationcount": 8
+ },
+ {
+  "name": "Mauritania",
+  "iso_3166_1": "MR",
+  "stationcount": 1
+ },
+ {
+  "name": "Montserrat",
+  "iso_3166_1": "MS",
+  "stationcount": 1
+ },
+ {
+  "name": "Malta",
+  "iso_3166_1": "MT",
+  "stationcount": 10
+ },
+ {
+  "name": "Mauritius",
+  "iso_3166_1": "MU",
+  "stationcount": 1
+ },
+ {
+  "name": "Malawi",
+  "iso_3166_1": "MW",
+  "stationcount": 6
+ },
+ {
+  "name": "Mexico",
+  "iso_3166_1": "MX",
+  "stationcount": 773
+ },
+ {
+  "name": "Malaysia",
+  "iso_3166_1": "MY",
+  "stationcount": 35
+ },
+ {
+  "name": "Mozambique",
+  "iso_3166_1": "MZ",
+  "stationcount": 16
+ },
+ {
+  "name": "Namibia",
+  "iso_3166_1": "NA",
+  "stationcount": 14
+ },
+ {
+  "name": "New Caledonia",
+  "iso_3166_1": "NC",
+  "stationcount": 3
+ },
+ {
+  "name": "The Niger",
+  "iso_3166_1": "NE",
+  "stationcount": 1
+ },
+ {
+  "name": "Nigeria",
+  "iso_3166_1": "NG",
+  "stationcount": 17
+ },
+ {
+  "name": "Nicaragua",
+  "iso_3166_1": "NI",
+  "stationcount": 25
+ },
+ {
+  "name": "The Netherlands",
+  "iso_3166_1": "NL",
+  "stationcount": 346
+ },
+ {
+  "name": "Norway",
+  "iso_3166_1": "NO",
+  "stationcount": 98
+ },
+ {
+  "name": "Nepal",
+  "iso_3166_1": "NP",
+  "stationcount": 12
+ },
+ {
+  "name": "Nauru",
+  "iso_3166_1": "NR",
+  "stationcount": 1
+ },
+ {
+  "name": "New Zealand",
+  "iso_3166_1": "NZ",
+  "stationcount": 59
+ },
+ {
+  "name": "Oman",
+  "iso_3166_1": "OM",
+  "stationcount": 4
+ },
+ {
+  "name": "Panama",
+  "iso_3166_1": "PA",
+  "stationcount": 5
+ },
+ {
+  "name": "Peru",
+  "iso_3166_1": "PE",
+  "stationcount": 180
+ },
+ {
+  "name": "French Polynesia",
+  "iso_3166_1": "PF",
+  "stationcount": 3
+ },
+ {
+  "name": "Papua New Guinea",
+  "iso_3166_1": "PG",
+  "stationcount": 2
+ },
+ {
+  "name": "The Philippines",
+  "iso_3166_1": "PH",
+  "stationcount": 35
+ },
+ {
+  "name": "Pakistan",
+  "iso_3166_1": "PK",
+  "stationcount": 5
+ },
+ {
+  "name": "Poland",
+  "iso_3166_1": "PL",
+  "stationcount": 618
+ },
+ {
+  "name": "Saint Pierre And Miquelon",
+  "iso_3166_1": "PM",
+  "stationcount": 3
+ },
+ {
+  "name": "Puerto Rico",
+  "iso_3166_1": "PR",
+  "stationcount": 23
+ },
+ {
+  "name": "State Of Palestine",
+  "iso_3166_1": "PS",
+  "stationcount": 5
+ },
+ {
+  "name": "Portugal",
+  "iso_3166_1": "PT",
+  "stationcount": 153
+ },
+ {
+  "name": "Paraguay",
+  "iso_3166_1": "PY",
+  "stationcount": 17
+ },
+ {
+  "name": "Qatar",
+  "iso_3166_1": "QA",
+  "stationcount": 8
+ },
+ {
+  "name": "Reunion",
+  "iso_3166_1": "RE",
+  "stationcount": 10
+ },
+ {
+  "name": "Romania",
+  "iso_3166_1": "RO",
+  "stationcount": 148
+ },
+ {
+  "name": "Serbia",
+  "iso_3166_1": "RS",
+  "stationcount": 99
+ },
+ {
+  "name": "The Russian Federation",
+  "iso_3166_1": "RU",
+  "stationcount": 841
+ },
+ {
+  "name": "Rwanda",
+  "iso_3166_1": "RW",
+  "stationcount": 7
+ },
+ {
+  "name": "Saudi Arabia",
+  "iso_3166_1": "SA",
+  "stationcount": 16
+ },
+ {
+  "name": "Solomon Islands",
+  "iso_3166_1": "SB",
+  "stationcount": 1
+ },
+ {
+  "name": "Seychelles",
+  "iso_3166_1": "SC",
+  "stationcount": 1
+ },
+ {
+  "name": "The Sudan",
+  "iso_3166_1": "SD",
+  "stationcount": 1
+ },
+ {
+  "name": "Sweden",
+  "iso_3166_1": "SE",
+  "stationcount": 97
+ },
+ {
+  "name": "Singapore",
+  "iso_3166_1": "SG",
+  "stationcount": 23
+ },
+ {
+  "name": "Ascension And Tristan Da Cunha Saint Helena",
+  "iso_3166_1": "SH",
+  "stationcount": 1
+ },
+ {
+  "name": "Slovenia",
+  "iso_3166_1": "SI",
+  "stationcount": 67
+ },
+ {
+  "name": "Slovakia",
+  "iso_3166_1": "SK",
+  "stationcount": 71
+ },
+ {
+  "name": "Sierra Leone",
+  "iso_3166_1": "SL",
+  "stationcount": 4
+ },
+ {
+  "name": "San Marino",
+  "iso_3166_1": "SM",
+  "stationcount": 3
+ },
+ {
+  "name": "Senegal",
+  "iso_3166_1": "SN",
+  "stationcount": 12
+ },
+ {
+  "name": "Somalia",
+  "iso_3166_1": "SO",
+  "stationcount": 7
+ },
+ {
+  "name": "Suriname",
+  "iso_3166_1": "SR",
+  "stationcount": 3
+ },
+ {
+  "name": "South Sudan",
+  "iso_3166_1": "SS",
+  "stationcount": 1
+ },
+ {
+  "name": "El Salvador",
+  "iso_3166_1": "SV",
+  "stationcount": 12
+ },
+ {
+  "name": "Dutch Part Sint Maarten",
+  "iso_3166_1": "SX",
+  "stationcount": 2
+ },
+ {
+  "name": "Syrian Arab Republic",
+  "iso_3166_1": "SY",
+  "stationcount": 18
+ },
+ {
+  "name": "Eswatini",
+  "iso_3166_1": "SZ",
+  "stationcount": 1
+ },
+ {
+  "name": "The Turks And Caicos Islands",
+  "iso_3166_1": "TC",
+  "stationcount": 1
+ },
+ {
+  "name": "The French Southern Territories",
+  "iso_3166_1": "TF",
+  "stationcount": 1
+ },
+ {
+  "name": "Togo",
+  "iso_3166_1": "TG",
+  "stationcount": 4
+ },
+ {
+  "name": "Thailand",
+  "iso_3166_1": "TH",
+  "stationcount": 37
+ },
+ {
+  "name": "Tajikistan",
+  "iso_3166_1": "TJ",
+  "stationcount": 2
+ },
+ {
+  "name": "Timor Leste",
+  "iso_3166_1": "TL",
+  "stationcount": 1
+ },
+ {
+  "name": "Turkmenistan",
+  "iso_3166_1": "TM",
+  "stationcount": 1
+ },
+ {
+  "name": "Tunisia",
+  "iso_3166_1": "TN",
+  "stationcount": 24
+ },
+ {
+  "name": "Tonga",
+  "iso_3166_1": "TO",
+  "stationcount": 1
+ },
+ {
+  "name": "Türkiye",
+  "iso_3166_1": "TR",
+  "stationcount": 201
+ },
+ {
+  "name": "Trinidad And Tobago",
+  "iso_3166_1": "TT",
+  "stationcount": 9
+ },
+ {
+  "name": "Taiwan, Republic Of China",
+  "iso_3166_1": "TW",
+  "stationcount": 44
+ },
+ {
+  "name": "United Republic Of Tanzania",
+  "iso_3166_1": "TZ",
+  "stationcount": 24
+ },
+ {
+  "name": "Ukraine",
+  "iso_3166_1": "UA",
+  "stationcount": 196
+ },
+ {
+  "name": "Uganda",
+  "iso_3166_1": "UG",
+  "stationcount": 15
+ },
+ {
+  "name": "The United States Minor Outlying Islands",
+  "iso_3166_1": "UM",
+  "stationcount": 1
+ },
+ {
+  "name": "The United States Of America",
+  "iso_3166_1": "US",
+  "stationcount": 3630
+ },
+ {
+  "name": "Uruguay",
+  "iso_3166_1": "UY",
+  "stationcount": 30
+ },
+ {
+  "name": "Uzbekistan",
+  "iso_3166_1": "UZ",
+  "stationcount": 1
+ },
+ {
+  "name": "The Holy See",
+  "iso_3166_1": "VA",
+  "stationcount": 1
+ },
+ {
+  "name": "Saint Vincent And The Grenadines",
+  "iso_3166_1": "VC",
+  "stationcount": 4
+ },
+ {
+  "name": "Bolivarian Republic Of Venezuela",
+  "iso_3166_1": "VE",
+  "stationcount": 18
+ },
+ {
+  "name": "British Virgin Islands",
+  "iso_3166_1": "VG",
+  "stationcount": 1
+ },
+ {
+  "name": "US Virgin Islands",
+  "iso_3166_1": "VI",
+  "stationcount": 7
+ },
+ {
+  "name": "Vietnam",
+  "iso_3166_1": "VN",
+  "stationcount": 18
+ },
+ {
+  "name": "Vanuatu",
+  "iso_3166_1": "VU",
+  "stationcount": 1
+ },
+ {
+  "name": "Wallis And Futuna",
+  "iso_3166_1": "WF",
+  "stationcount": 1
+ },
+ {
+  "name": "WS",
+  "iso_3166_1": "WS",
+  "stationcount": 1
+ },
+ {
+  "name": "Kosovo",
+  "iso_3166_1": "XK",
+  "stationcount": 4
+ },
+ {
+  "name": "Yemen",
+  "iso_3166_1": "YE",
+  "stationcount": 3
+ },
+ {
+  "name": "Mayotte",
+  "iso_3166_1": "YT",
+  "stationcount": 3
+ },
+ {
+  "name": "South Africa",
+  "iso_3166_1": "ZA",
+  "stationcount": 77
+ },
+ {
+  "name": "Zambia",
+  "iso_3166_1": "ZM",
+  "stationcount": 17
+ },
+ {
+  "name": "Zimbabwe",
+  "iso_3166_1": "ZW",
+  "stationcount": 3
+ }
+]
